@@ -1,0 +1,13 @@
+diff --git a/node_modules/sp-react-native-mqtt/android/build.gradle b/node_modules/sp-react-native-mqtt/android/build.gradle
+index a518716..99eddd0 100644
+--- a/node_modules/sp-react-native-mqtt/android/build.gradle
++++ b/node_modules/sp-react-native-mqtt/android/build.gradle
+@@ -5,7 +5,7 @@ def safeExtGet(prop, fallback) {
+ buildscript {
+   repositories {
+     google()
+-    jcenter()
++    mavenCentral()  // was jcenter()
+   }
+ 
+   dependencies {
